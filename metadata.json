@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Djellza Studenica - Luxury Dental Clinic",
+  "description": "Premium luxury dental clinic website for Dr. Djellza Studenica, specializing in cosmetic dentistry, orthodontics, general dentistry, and high-end smile transformations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
